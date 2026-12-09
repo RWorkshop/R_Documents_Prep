@@ -1,2 +1,0 @@
-Computing for Data Analysis
-=======================
